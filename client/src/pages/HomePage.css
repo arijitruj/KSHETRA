@@ -61,6 +61,205 @@
   margin-bottom: 32px;
 }
 
+/* =====================================
+   KSHETRA HOMEPAGE - MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+  .home-container {
+    width: 100%;
+    padding: 20px 16px 48px;
+  }
+
+  .hero-editorial {
+    margin: 12px auto 32px;
+    padding: 0 4px;
+  }
+
+  .hero-badge-row {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .hero-headline {
+    font-size: clamp(2rem, 8vw, 2.8rem);
+    line-height: 1.15;
+    margin-bottom: 14px;
+  }
+
+  .hero-subhead {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    margin-bottom: 22px;
+  }
+
+  .hero-metrics-bar {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px 12px;
+    border-radius: 20px;
+  }
+
+  .metric-item {
+    flex: 1 1 35%;
+    min-width: 100px;
+  }
+
+  .metric-number {
+    font-size: 1.35rem;
+  }
+
+  .metric-label {
+    font-size: 0.62rem;
+    text-align: center;
+  }
+
+  .metric-divider {
+    display: none;
+  }
+
+  .map-section {
+    margin: 24px 0 40px;
+    gap: 14px;
+  }
+
+  .map-section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .map-section-title {
+    font-size: 1.65rem;
+  }
+
+  .map-section-desc {
+    text-align: left;
+    font-size: 0.88rem;
+  }
+
+  .featured-section {
+    margin: 42px 0;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .section-description {
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .region-filter-tabs {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 8px;
+    padding: 8px 2px 14px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .region-pill {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 8px 14px;
+  }
+
+  .states-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .state-card-media {
+    height: 150px;
+  }
+
+  .state-card-body {
+    padding: 12px;
+  }
+
+  .state-name {
+    font-size: 1rem;
+  }
+
+  .state-tagline {
+    font-size: 0.78rem;
+  }
+
+  .state-card-footer {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .architecture-section {
+    margin-top: 48px;
+    padding: 30px 20px;
+    border-radius: 20px;
+  }
+
+  .architecture-inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .architecture-heading {
+    font-size: 1.8rem;
+  }
+
+  .architecture-body {
+    font-size: 0.9rem;
+  }
+
+  .viva-badge-card {
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .hero-headline {
+    font-size: 2rem;
+  }
+
+  .hero-metrics-bar {
+    gap: 14px 8px;
+  }
+
+  .metric-item {
+    flex-basis: 40%;
+  }
+
+  .states-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .state-card-media {
+    height: 190px;
+  }
+
+  .architecture-section {
+    padding: 24px 16px;
+  }
+
+  .architecture-heading {
+    font-size: 1.55rem;
+  }
+
+  .arch-point {
+    padding: 13px;
+    gap: 10px;
+  }
+}
+
+
 /* Metrics Bar - Glassmorphism Centerpiece */
 .hero-metrics-bar {
   display: flex;
