@@ -75,6 +75,98 @@
   margin-top: 3px;
 }
 
+/* MOBILE RESPONSIVE NAVBAR */
+@media (max-width: 768px) {
+  .navbar-container {
+    height: auto;
+    min-height: 64px;
+  }
+
+  .navbar-inner {
+    height: auto;
+    min-height: 64px;
+    padding: 10px 14px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .navbar-brand {
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brand-title {
+    font-size: 1.1rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.5rem;
+    letter-spacing: 0.1em;
+  }
+
+  .navbar-actions {
+    gap: 8px;
+  }
+
+  .journey-pill-btn {
+    padding: 8px 10px;
+    gap: 6px;
+    font-size: 0.75rem;
+  }
+
+  .auth-signin-btn {
+    padding: 8px 10px;
+    font-size: 0.75rem;
+  }
+
+  .user-name {
+    display: none;
+  }
+
+  .navbar-links {
+    order: 3;
+    width: 100%;
+    justify-content: space-around;
+    gap: 4px;
+    padding: 5px;
+  }
+
+  .nav-link {
+    padding: 8px 7px;
+    gap: 5px;
+    font-size: 0.72rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar-inner {
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .brand-subtitle {
+    display: none;
+  }
+
+  .brand-title {
+    font-size: 1rem;
+  }
+
+  .journey-pill-btn {
+    padding: 7px;
+    gap: 4px;
+  }
+
+  .nav-link {
+    padding: 7px 4px;
+    font-size: 0.65rem;
+  }
+}
+
 /* Navigation Links */
 .navbar-links {
   display: flex;
