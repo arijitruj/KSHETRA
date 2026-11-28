@@ -1,0 +1,76 @@
+/* Simple intro: logo + rotating globe */
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  /* Aesthetic dark gradient background */
+  background: linear-gradient(135deg, #2A2312, #3E2E1F);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.intro-content {
+  text-align: center;
+  color: #FFBE0B; /* gold */
+}
+
+.intro-logo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.intro-globe {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #4da6ff 0%, #003366 70%);
+  position: relative;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* Add simple continent shapes */
+.intro-globe::before {
+  content: '';
+  position: absolute;
+  top: 20%;
+  left: 15%;
+  width: 30%;
+  height: 30%;
+  background: #2A2312;
+  border-radius: 50%;
+  transform: rotate(30deg);
+}
+.intro-globe::after {
+  content: '';
+  position: absolute;
+  bottom: 15%;
+  right: 20%;
+  width: 25%;
+  height: 25%;
+  background: #2A2312;
+  border-radius: 50%;
+  transform: rotate(-20deg);
+}
+
+/* Phase‑specific animations */
+.intro-globe.rotate {
+  animation: rotateGlobe 1.5s linear infinite;
+}
+
+.intro-globe.zoom {
+  animation: zoomGlobe 1s ease-out forwards;
+}
+
+@keyframes rotateGlobe {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes zoomGlobe {
+  from { transform: scale(1) rotate(0deg); }
+  to   { transform: scale(4) rotate(360deg); }
+}
+
